@@ -1,0 +1,14 @@
+{% extends 'base.html'%}
+{% block title %}
+form
+{% endblock %}
+
+{% block body %}
+<form method="POST" action="/sum/">
+ {% csrf_token %}
+ <input type="text" placeholder="enter number 1" name="number1"> 
+ <input type="text" placeholder="enter number 2" name="number2"> 
+ <button type="submit">sum</button>
+ <p>{{sum}}</p>
+</form>
+{% endblock %}

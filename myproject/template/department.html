@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}
+Departments
+{% endblock %}
+
+{% block body %}
+<div class="min-h-screen bg-gradient-to-br from-blue-50 to-blue-200 py-12 px-6">
+
+  <h2 class="text-4xl font-extrabold text-center text-black mb-3">Our Departments</h2>
+  <p class="text-center text-gray-600 mb-10">Providing specialized care across all major medical fields</p>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto">
+    {% for d in dep %}
+    <div class="backdrop-blur-xl bg-white/60 border border-blue-200 shadow-xl rounded-2xl p-6 hover:scale-[1.03] hover:shadow-2xl transition-all duration-300">
+
+      <div class="flex items-center space-x-3 mb-3">
+        <h3 class="text-xl font-bold text-blue-800">{{ d.dep_name }}</h3>
+      </div>
+
+      <p class="text-gray-700 text-sm leading-relaxed">
+        {{ d.dep_dipscription }}
+      </p>
+
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
