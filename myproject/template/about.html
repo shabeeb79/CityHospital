@@ -1,8 +1,51 @@
 {% extends 'base.html' %}
-{% block title %}
-<p>about</p>
-{% endblock %}
+{% load static %}
+
+{% block title %}About Us{% endblock %}
 
 {% block body %}
-<p>about page</p>
+<div class="container mx-auto px-6 py-12">
+    <h1 class="text-4xl font-bold text-center text-blue-700 mb-6">About Us</h1>
+
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+        CarePoint Hospital Management System is a user-friendly digital platform created to simplify and modernize everyday hospital activities.
+        It brings patients, doctors, departments, appointments, and billing under one organized system, helping hospitals operate smoothly and efficiently.
+    </p>
+
+    <h2 class="text-2xl font-semibold text-blue-600 mb-3">Our Vision</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+        Our vision is to support healthcare institutions with smart technology that minimizes paperwork, reduces errors,
+        and improves patient satisfaction. We aim to build a digital environment where hospitals can focus more on patient
+        care instead of manual processes.
+    </p>
+
+    <h2 class="text-2xl font-semibold text-blue-600 mb-3">What We Offer</h2>
+    <ul class="list-disc pl-6 text-lg text-gray-700 space-y-3 mb-6">
+        <li>A fully integrated appointment booking and scheduling system.</li>
+        <li>Easy patient registration and detailed medical record management.</li>
+        <li>Doctor profiles with specializations, availability, and assigned departments.</li>
+        <li>Secure authentication for admin, doctors, receptionists, and staff.</li>
+        <li>Responsive and clean interface suitable for mobile and desktop.</li>
+        <li>Reliable billing module for generating invoices and maintaining payment history.</li>
+        <li>Centralized dashboard for managing hospital activities efficiently.</li>
+    </ul>
+
+    <h2 class="text-2xl font-semibold text-blue-600 mb-3">Why CarePoint?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+        CarePoint is designed with simplicity and performance in mind. Built using Django, one of the most secure and powerful web frameworks,
+        the system ensures fast loading, strong data protection, and easy scalability for hospitals of all sizes.
+        Whether you run a small clinic or a multi-specialty hospital, CarePoint adapts to your needs effortlessly.
+    </p>
+
+    <h2 class="text-2xl font-semibold text-blue-600 mb-3">Our Mission</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+        Our mission is to make healthcare management digital, organized, and stress-free. We want to empower hospitals
+        with technology that saves time, reduces workload, and improves the patient experience from the moment they enter
+        to the moment they leave.
+    </p>
+
+    <p class="text-lg text-gray-700 font-medium">
+        CarePoint is not just a system. It is a step toward smarter, faster, and more reliable healthcare.
+    </p>
+</div>
 {% endblock %}

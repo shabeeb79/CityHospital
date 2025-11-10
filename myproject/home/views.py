@@ -3,10 +3,8 @@ from django.http import HttpResponse
 from .models import departments,Doctors,Booking
 from .forms import BookingForm
 from django.contrib.auth import authenticate,login
+from django.contrib.auth.decorators import login_required
 
-def index(request):
-    numbers={'num1':10,'numbs':["shabeeb","subair","haoi"]}
-    return render(request, 'home.html',numbers)
 def about(request):
     return render(request, 'about.html')
 def contact(request):
@@ -16,9 +14,9 @@ def doctors(request):
         "doc":Doctors.objects.all()
     }
     return render(request, 'doctors.html', context)
-def Register(request):
-    if request.method == 'POST':
-        RegForm = RegisterForm(re)
+# def Register(request):
+#     if request.method == 'POST':
+#         RegForm = RegisterForm(re)
 def booking(request):
     if request.method=='POST':
         form=BookingForm(request.POST)
@@ -49,11 +47,6 @@ def Login(request):
         else:
             return HttpResponse("invalid user")
     return render(request, 'Login.html')
-# def sum(request):
-#     if request.method == "POST":
-#         num1 = request.POST['number1']
-#         num2 = request.POST['number2']
-#         summ = int(num1)+int(num2)
-#         return render(request, 'Form.html', {"sum":summ})
-#     return render(request, 'Form.html')
-  
+@login_required
+def index(request):
+    return render(request, 'home.html')
